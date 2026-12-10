@@ -61,6 +61,10 @@ const assert = require("node:assert/strict"),
       "file://" + path.resolve("tests-locaux/test-download.html"),
     );
     assert.equal(await again.locator('[data-a="enter"]').count(), 6);
+    await again.getByRole("button", { name: "Sources et crédits" }).click();
+    await again.getByText("Licence MIT du code", { exact: true }).click();
+    const notice = again.locator("dialog details[open] pre");
+    assert.equal(await notice.innerText(), fs.readFileSync("LICENSE", "utf8").trimEnd());
     await again.close();
     await c("enter", 1);
     await shot("lit");

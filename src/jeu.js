@@ -578,6 +578,9 @@ function refs() {
     "Sources et crédits",
     `<p><b>Dr Paul Padovani · Cardiologie pédiatrique et congénitale</b></p><p>Les six prénoms sont fictifs. Situations adaptées du Cours Sandwich et du prototype Garde libre. Âges, valeurs et évolutions sont scénarisés. Les examens marqués « simulé » ne sont pas des données cliniques originales.</p><p>Les clichés sont des documents cliniques de référence. Les radiographies de Lee reproduisent le panneau A de chaque figure originale. Le cliché de Kim illustre la congestion associée à un myxome de l’oreillette gauche chez un adolescent. Les figures sous licence BY-NC sont réservées aux usages non commerciaux.</p>${radios.map((r, i) => '<p class="source">Chambre ' + num(i) + " · " + creditRadio(i) + "</p>").join("")}<p>Chambre 06 · ECG initial de la diapo 27 du cours, avec autorisation.</p><p>Tracés simulés et animations pédagogiques. Séquences de réentrée, Coumel et tachycardie atriale adaptées d’ECG interactif. Les schémas sont qualitatifs. Les conduites illustrées sont propres à ces cas et ne remplacent ni les protocoles locaux ni l’avis d’une équipe spécialisée.</p><h3>Projets et références</h3>${links.map(([l, u]) => '<a class="file" rel="noopener" target="_blank" href="' + u + '">' + l + "</a>").join("")}`,
   );
+  document.querySelector("#body").prepend(
+    document.querySelector("#licence-code").content.cloneNode(true),
+  );
 }
 function action(a, v) {
   const s = state();

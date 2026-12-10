@@ -6,6 +6,10 @@ Six situations de cardiologie pédiatrique pour les internes de pédiatrie. Un j
 
 ![Vue du service et des six chambres](assets/service.png)
 
+## Licence
+
+Le code original du jeu et ses outils sont distribués sous [licence MIT](LICENSE). Cette licence s’applique aussi au code embarqué dans le fichier HTML hors ligne. Les radiographies, les ECG cliniques et les autres illustrations conservent leurs droits propres. Les conditions de réutilisation des documents cliniques figurent dans les [crédits](#cadre-pédagogique-et-crédits) et dans **Sources et crédits** à l’intérieur du jeu.
+
 ## Pendant la séance
 
 Choisissez une chambre. Cliquez sur le patient pour recueillir le motif de consultation. Sélectionnez un instrument puis, selon le geste, cliquez sur le thorax ou sur le membre à examiner. La carte reste accessible par le bouton **Couloir**.

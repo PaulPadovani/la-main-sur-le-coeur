@@ -20,6 +20,7 @@ const js = ["cas", "examens", "physio", "jeu"]
   .map((n) => read("src/" + n + ".js"))
   .join("\n");
 const html = read("src/page.html")
+  .replace("/*LICENCE*/", () => read("LICENSE").trimEnd())
   .replace("/*STYLE*/", () => read("src/style.css"))
   .replace("/*CODE*/", () => "const IMG=" + JSON.stringify(media) + ";\n" + js);
 fs.writeFileSync("index.html", html);
